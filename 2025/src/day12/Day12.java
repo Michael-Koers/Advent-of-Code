@@ -4,6 +4,7 @@ import config.Year2025;
 
 import java.io.IOException;
 import java.util.List;
+import java.util.stream.Stream;
 
 public class Day12 extends Year2025 {
 
