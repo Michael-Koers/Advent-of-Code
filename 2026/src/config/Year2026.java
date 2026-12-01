@@ -36,6 +36,6 @@ public abstract class Year2026 implements Year {
 
     @Override
     public int getYear() {
-        return 2025;
+        return 2026;
     }
 }
