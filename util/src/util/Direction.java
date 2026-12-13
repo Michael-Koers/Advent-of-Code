@@ -1,5 +1,7 @@
 package util;
 
+import java.util.List;
+
 public enum Direction {
 
     LEFT(new Point(-1, 0)),
@@ -51,5 +53,9 @@ public enum Direction {
             case UP -> RIGHT;
             default -> throw new UnsupportedOperationException("Direction " + this + " is not supported yet");
         };
+    }
+
+    public static List<Direction> cardinal() {
+        return List.of(UP, RIGHT, DOWN, LEFT);
     }
 }
