@@ -17,7 +17,7 @@ import java.util.PriorityQueue;
 
 public class Day10 extends Year2026 {
 
-    static void main() throws IOException {
+    static void main(String[] args) throws IOException {
         var day = new Day10();
         day.solve(day.readInput());
     }
